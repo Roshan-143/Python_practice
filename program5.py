@@ -25,4 +25,5 @@ def is_palindrome(num):
         return f"Palindrome..."
     else:
         return f"Not Palindrome..."
-print(is_palindrome(555))
+print(is_palindrome(5554))
+# Finished.
