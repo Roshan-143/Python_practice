@@ -21,4 +21,3 @@ print(duplicates)
 # lst=[2,3,24,4,2,3,5,3,4,5]
 # duplicates=list(set([x for x in lst if lst.count(x)>1]))
 # print(duplicates)
-#
