@@ -5,3 +5,7 @@ and use those patterns to make decisions or predictions on new data without bein
     1.Supervised Learning.
     2.Unsupervised Learning.
     3.Reinforcement Learning.
+1.SUPERVISED LEARNING-
+    Model is trained on labeled data.
+    Every input has a corresponding correct output.
+    
