@@ -1,0 +1,3 @@
+#WHAT IS ML-
+Machine Learning is a branch of AI where systems learn patterns from historical data
+and use those patterns to make decisions or predictions on new data without being explicitly programmed for every possible case.
