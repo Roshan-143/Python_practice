@@ -12,5 +12,7 @@ TYPES OF ML-
     Every input has a corresponding correct output.
     TYPES OF SUPERVISED LEARNING-
         1.CLASSIFICATION- output is a category(spam/Not-spam,yes/no)
-        2.REGRESSION- output is a continuous number(house price,temperature)
+        predicts a category/class.
+        Algorithms-logistic regression,decision tree,random forest
+        2.REGRESSION- output is a continuous number(house price,temperature) 
     
