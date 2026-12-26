@@ -6,6 +6,9 @@ def freq_count(name):
             seen[ch] += 1
         else:
             seen[ch] = 1
-    return seen
+    for i in range(26):
+        ch=chr(ord("a")+i)
+        if ch in seen:
+            print(f"{ch}:{seen[ch]}")
 name=input("Enter Your Name:")
-print(freq_count(name))
+freq_count(name)
