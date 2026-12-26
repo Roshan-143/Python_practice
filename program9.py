@@ -10,5 +10,5 @@ def freq_count(name):
         ch=chr(ord("a")+i)
         if ch in seen:
             print(f"{ch}:{seen[ch]}")
-name=input("Enter Your Name:")
+name=input("Enter Your Name:").lower()
 freq_count(name)
