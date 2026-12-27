@@ -35,3 +35,7 @@ TYPES OF ML-
     2.Exploratory Data Analysis
     3.Feature Engineering
     4.Train/Validate/Test
+    5.Choose and Train Model
+    6.Evaluate And Tune
+    7.Final Evaluation on Test 
+    8.Deploy and Monitore
