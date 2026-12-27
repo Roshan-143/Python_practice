@@ -29,3 +29,6 @@ TYPES OF ML-
 3.REINFORCEMENT LEARNING-
     An Agent learns by taking actions in an environment and receiving rewards or penalties.
     Use Cases- game AI, Robotics, Self Driving Cars.
+
+# Machine Learning Pipeline-
+    1.Collect And Clean Data
