@@ -25,3 +25,7 @@ TYPES OF ML-
     Algorithms- KMeans, DBSCAN, HIERARCHICAL Clustering, PCA
     CLUSTERING- clustering groups similar data points together. You don't give groups beforehand, the algorithm discovers
     them based on similarity.
+
+3.REINFORCEMENT LEARNING-
+    An Agent learns by taking actions in an environment and receiving rewards or penalties.
+    Use Cases- game AI, Robotics, Self Driving Cars.
