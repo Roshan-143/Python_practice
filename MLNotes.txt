@@ -32,3 +32,6 @@ TYPES OF ML-
 
 # Machine Learning Pipeline-
     1.Collect And Clean Data
+    2.Exploratory Data Analysis
+    3.Feature Engineering
+    4.Train/Validate/Test
