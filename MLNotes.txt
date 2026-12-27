@@ -15,4 +15,13 @@ TYPES OF ML-
         predicts a category/class.
         Algorithms-logistic regression,decision tree,random forest.
         2.REGRESSION- output is a continuous number(house price,temperature) 
-    
+        predicts continuous numerical value.
+        Algorithms- linear regression, Decision tree regressor, Random forest regressor, XGBoost Regressor.
+
+2.UNSUPERVISED LEARNING-
+    Model finds hidden patterns in unlabeled data.
+    No target/label is provided.
+    Use Cases- Customer segmentation, Anomaly Detection, Topic Modeling.
+    Algorithms- KMeans, DBSCAN, HIERARCHICAL Clustering, PCA
+    CLUSTERING- clustering groups similar data points together. You don't give groups beforehand, the algorithm discovers
+    them based on similarity.
