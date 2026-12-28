@@ -41,4 +41,6 @@ TYPES OF ML-
     8.Deploy and Monitore
 
 1.COLLECT AND CLEAN DATA-
-Data collection is the process of gathering required data to solve a business problem.
+Data collection is the process of gathering required data to solve a business/ML problem.
+Before collecting data first define business problem, what do you want to predict, what data is required, 
+where can we obtain it.
