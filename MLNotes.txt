@@ -51,3 +51,8 @@ Good ML Data should be-
 Loading Dataset-
     import pandas as pd 
     df=pd.read_csv("housing.csv")
+#Understand the dataset-
+Before cleaning dataset, inspect it-
+-df.shape
+-df.dtypes
+-df.describe()
