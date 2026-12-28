@@ -60,3 +60,5 @@ Checking missing values-
 df.isnull().sum()
 df.dropna()
 df["Area"].fillna(df["Area"].mean())
+df.duplicated().sum()
+df.drop_duplicates()
