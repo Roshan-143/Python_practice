@@ -44,3 +44,7 @@ TYPES OF ML-
 Data collection is the process of gathering required data to solve a business/ML problem.
 Before collecting data first define business problem, what do you want to predict, what data is required, 
 where can we obtain it.
+Good ML Data should be-
+    1.Relevant- related to the problem.
+    2.Sufficient- Enough Observations.
+    3.Accurate- Fewer errors.
