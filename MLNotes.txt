@@ -48,3 +48,6 @@ Good ML Data should be-
     1.Relevant- related to the problem.
     2.Sufficient- Enough Observations.
     3.Accurate- Fewer errors.
+Loading Dataset-
+    import pandas as pd 
+    df=pd.read_csv("housing.csv")
