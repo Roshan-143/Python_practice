@@ -56,3 +56,5 @@ Before cleaning dataset, inspect it-
 -df.shape
 -df.dtypes
 -df.describe()
+Checking missing values-
+df.isnull().sum()
