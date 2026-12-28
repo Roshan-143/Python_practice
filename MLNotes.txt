@@ -39,3 +39,6 @@ TYPES OF ML-
     6.Evaluate And Tune
     7.Final Evaluation on Test 
     8.Deploy and Monitore
+
+1.COLLECT AND CLEAN DATA-
+Data collection is the process of gathering required data to solve a business problem.
