@@ -62,4 +62,4 @@ df.dropna()
 df["Area"].fillna(df["Area"].mean())
 df.duplicated().sum()
 df.drop_duplicates()
-#
+df.
