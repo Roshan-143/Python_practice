@@ -65,3 +65,5 @@ df.drop_duplicates()
 df["location"].fillna(df["location"].mode()[0])
 #Outlier-
 An outlier is an observation that is unusually far from the general distribution of the data.
+#Data Leakage-
+Happens when information that shouldn't be available to the model during prediction accidentally enters training.
