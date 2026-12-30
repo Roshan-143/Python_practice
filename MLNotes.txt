@@ -73,3 +73,5 @@ Common causes:
     - Target variable accidentally included as a feature
     - Future information in features
     - Fitting preprocessing on the full dataset
+
+2.Exploratory Data Analysis (EDA)-
