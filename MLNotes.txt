@@ -75,7 +75,8 @@ Common causes:
     - Fitting preprocessing on the full dataset
 
 2.Exploratory Data Analysis (EDA)-
-    -Univariate Analysis
+    -Univariate Analysis-Study one variable at a time — mean, median, mode, std, distribution.
+        Visualization: Histogram, Box plot, Bar chart
     -Bivariate Analysis
     -Correlation
     -Class Imbalance
