@@ -75,3 +75,4 @@ Common causes:
     - Fitting preprocessing on the full dataset
 
 2.Exploratory Data Analysis (EDA)-
+    -Univariate Analysis
