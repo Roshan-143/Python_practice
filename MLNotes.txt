@@ -67,6 +67,9 @@ df["location"].fillna(df["location"].mode()[0])
 An outlier is an observation that is unusually far from the general distribution of the data.
 #Data Leakage-
 Happens when information that shouldn't be available to the model during prediction accidentally enters training.
-Example:** Predicting loan default but including "loan status after 6 months" as a feature — that data wouldn't exist at prediction time.
-
-**Common causes:**
+Example: Predicting loan default but including "loan status after 6 months" as a feature that data wouldn't exist at prediction time.
+Common causes:
+    - Using test data during preprocessing
+    - Target variable accidentally included as a feature
+    - Future information in features
+    - Fitting preprocessing on the full dataset
