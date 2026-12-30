@@ -76,3 +76,6 @@ Common causes:
 
 2.Exploratory Data Analysis (EDA)-
     -Univariate Analysis
+    -Bivariate Analysis
+    -Correlation
+    -Class Imbalance
