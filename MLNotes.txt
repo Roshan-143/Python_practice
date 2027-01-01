@@ -81,3 +81,5 @@ Common causes:
         Study the relationship between two variables.
     -Correlation
     -Class Imbalance
+3.Feature Engineering-
+    Feature Creation-transform raw data into more meaningful representations.
