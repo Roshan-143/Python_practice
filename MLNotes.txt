@@ -83,3 +83,6 @@ Common causes:
     -Class Imbalance
 3.Feature Engineering-
     Feature Creation-transform raw data into more meaningful representations.
+    Feature Scaling-Standardization, Normalization.
+    Encoding Categorical variables
+    
