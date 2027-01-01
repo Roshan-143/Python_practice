@@ -87,3 +87,4 @@ Common causes:
     Encoding Categorical variables
     Feature Selection-Reduce from 100 features to the 20 most useful ones.
 4.Train/ Validation/ Test-
+    Training Data-Used to learn model parameters, the model discovers relationship between features and target.
