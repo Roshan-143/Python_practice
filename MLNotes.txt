@@ -85,4 +85,4 @@ Common causes:
     Feature Creation-transform raw data into more meaningful representations.
     Feature Scaling-Standardization, Normalization.
     Encoding Categorical variables
-    
+    Feature Selection-Reduce from 100 features to the 20 most useful ones.
