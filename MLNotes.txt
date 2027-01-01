@@ -86,3 +86,4 @@ Common causes:
     Feature Scaling-Standardization, Normalization.
     Encoding Categorical variables
     Feature Selection-Reduce from 100 features to the 20 most useful ones.
+4.Train/ Validation/ Test-
